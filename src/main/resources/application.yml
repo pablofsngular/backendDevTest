@@ -1,0 +1,32 @@
+server:
+  port: ${SERVER_PORT:5000}
+  shutdown: graceful
+  tomcat:
+    accept-count: 500
+    max-connections: 8192
+
+spring:
+  application:
+    name: similar-products
+  threads:
+    virtual:
+      enabled: true
+  lifecycle:
+    timeout-per-shutdown-phase: 15s
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+app:
+  upstream:
+    base-url: ${UPSTREAM_BASE_URL:http://localhost:3001}
+    connect-timeout: 1s
+    read-timeout: 2500ms
+    max-connections: 600
+  cache:
+    enabled: ${CACHE_ENABLED:true}
+    ttl: 30s
+    maximum-size: 1000
