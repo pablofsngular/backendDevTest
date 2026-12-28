@@ -1,0 +1,22 @@
+src/main/java/com/backenddevtest/similarproducts/infrastructure/config/ApplicationConfig.java
+  h_c89805fee5e5dd 1-44
+src/main/java/com/backenddevtest/similarproducts/infrastructure/config/CacheProperties.java
+  h_c89805fee5e5dd 1-18
+src/main/java/com/backenddevtest/similarproducts/infrastructure/outbound/cache/ResilientProductCatalogAdapter.java
+  h_c89805fee5e5dd 1-132
+src/main/resources/application.yml
+  h_c89805fee5e5dd 33
+src/test/java/com/backenddevtest/similarproducts/infrastructure/outbound/cache/ResilientProductCatalogAdapterTest.java
+  h_c89805fee5e5dd 1-216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b5d58a3b592a3c6de6441105ae501a07fec41b5b",
+  "prompts": {},
+  "humans": {
+    "h_c89805fee5e5dd": {
+      "author": "Pablo Fariña Clemente <pablofcl@ext.inditex.com>"
+    }
+  }
+}
