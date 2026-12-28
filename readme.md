@@ -31,3 +31,24 @@ The following topics will be considered:
 - Code clarity and maintainability
 - Performance
 - Resilience
+
+---
+
+## Quickstart (`yourApp`)
+
+### Prerequisites
+- **Java 21+** (enabled with Virtual Threads; ensure `JAVA_HOME` points to a JDK 21+ runtime)
+- **Docker & Docker Compose** (for mocks and `k6` load testing)
+
+### Build & Verify
+```bash
+./mvnw clean verify
+```
+
+### Start the Service (Port `5000`)
+```bash
+./mvnw spring-boot:run
+```
+
+The application exposes the API on `http://localhost:5000` and health probes on `http://localhost:5000/actuator/health`.
+
