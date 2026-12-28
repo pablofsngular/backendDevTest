@@ -1,0 +1,20 @@
+src/main/java/com/backenddevtest/similarproducts/infrastructure/outbound/http/HttpProductCatalogAdapter.java
+  h_c89805fee5e5dd 1-102
+src/main/java/com/backenddevtest/similarproducts/infrastructure/outbound/http/UpstreamCatalogException.java
+  h_c89805fee5e5dd 1-12
+src/main/java/com/backenddevtest/similarproducts/infrastructure/outbound/http/UpstreamProductDetailDto.java
+  h_c89805fee5e5dd 1-25
+src/test/java/com/backenddevtest/similarproducts/infrastructure/outbound/http/HttpProductCatalogAdapterTest.java
+  h_c89805fee5e5dd 1-187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4250573ef18843c8d61af2d43efe2ba2647a007c",
+  "prompts": {},
+  "humans": {
+    "h_c89805fee5e5dd": {
+      "author": "Pablo Fariña Clemente <pablofcl@ext.inditex.com>"
+    }
+  }
+}
