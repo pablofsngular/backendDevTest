@@ -1,0 +1,22 @@
+src/main/java/com/backenddevtest/similarproducts/domain/exception/ProductNotFoundException.java
+  h_c89805fee5e5dd 1-15
+src/main/java/com/backenddevtest/similarproducts/domain/model/ProductDetail.java
+  h_c89805fee5e5dd 1-23
+src/main/java/com/backenddevtest/similarproducts/domain/port/in/SimilarProductsUseCase.java
+  h_c89805fee5e5dd 1-10
+src/main/java/com/backenddevtest/similarproducts/domain/port/out/ProductCatalogPort.java
+  h_c89805fee5e5dd 1-13
+src/test/java/com/backenddevtest/similarproducts/domain/model/ProductDetailTest.java
+  h_c89805fee5e5dd 1-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "527c0d47165c48e7467fb572dd23567511fe4f19",
+  "prompts": {},
+  "humans": {
+    "h_c89805fee5e5dd": {
+      "author": "Pablo Fariña Clemente <pablofcl@ext.inditex.com>"
+    }
+  }
+}
