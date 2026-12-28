@@ -1,0 +1,18 @@
+pom.xml
+  h_c89805fee5e5dd 47-50,63-68
+src/main/java/com/backenddevtest/similarproducts/infrastructure/config/UpstreamHttpClientConfig.java
+  h_c89805fee5e5dd 1-63
+src/main/java/com/backenddevtest/similarproducts/infrastructure/config/UpstreamProperties.java
+  h_c89805fee5e5dd 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4db547173cc5cde09e7f99b9aadd9ba2609fa10a",
+  "prompts": {},
+  "humans": {
+    "h_c89805fee5e5dd": {
+      "author": "Pablo Fariña Clemente <pablofcl@ext.inditex.com>"
+    }
+  }
+}
