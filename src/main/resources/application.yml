@@ -30,3 +30,4 @@ app:
     enabled: ${CACHE_ENABLED:true}
     ttl: 30s
     maximum-size: 1000
+    failure-cooldown: ${FAILURE_COOLDOWN:5s}
